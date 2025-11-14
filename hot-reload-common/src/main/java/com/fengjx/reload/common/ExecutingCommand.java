@@ -29,6 +29,7 @@ public class ExecutingCommand {
      * string if the command failed
      */
     public static List<String> runNative(String cmdToRun) {
+        AnsiLog.info("run command: {}", cmdToRun);
         String[] cmd = cmdToRun.split(" ");
         return runNative(cmd);
     }
